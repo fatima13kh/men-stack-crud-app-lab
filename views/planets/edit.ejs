@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit <%= planet.name %></title>
+     <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+  <h1>Edit <%= planet.name %></h1>
+  <form action="/planets/<%=planet._id%>?_method=PUT" method="POST">
+  <label for="name">Name:</label>
+  <input type="text" name="name" value="<%= planet.name %>" />
+
+
+  <label for="hasRings">Has Rings?</label>
+  <input type="checkbox" name="hasRings" id="has-rings" <% if (planet.hasRings) { %>checked<% } %> >
+
+
+  <button type="submit">Update Planet</button>
+</form>
+  <a class="planets-index-link" href="/planets">
+   <div class="index-link-text">Back to Planets</div>
+ </a>
+</body>
+
+</html>

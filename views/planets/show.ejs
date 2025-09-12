@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= planet.name %></title> 
+     <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <h1><%= planet.name %></h1>
+<% if(planet.hasRings){ %>
+<p>This planet has rings!</p>
+<% } else { %>
+<p>This planet does not have rings!</p>
+<% } %>
+<!-- delete button -->
+<form action="/planets/<%=planet._id%>?_method=DELETE" method="POST">
+  <button type="submit">Delete <%= planet.name %></button>
+</form>
+<!-- edit page link -->
+<a href="/planets/<%= planet._id %>/edit">Edit <%= planet.name %></a>
+<a class="planets-index-link" href="/planets">
+     <div class="index-link-text">Back to Planets</div>
+   </a>
+
+</body>
+</html>
