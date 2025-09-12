@@ -6,7 +6,8 @@
     <title><%= planet.name %></title> 
      <link rel="stylesheet" href="/stylesheets/style.css" />
   </head>
-  <body>
+  <body class="planets-bg">
+ <div class="overlay-box">
     <h1><%= planet.name %></h1>
 <% if(planet.hasRings){ %>
 <p>This planet has rings!</p>
@@ -22,6 +23,7 @@
 <a class="planets-index-link" href="/planets">
      <div class="index-link-text">Back to Planets</div>
    </a>
-
+ </div>
 </body>
+ <footer>Icons by <a href="https://4kwallpapers.com/space/solar-system-12831.html">4K Wallpapers</a></footer>
 </html>
